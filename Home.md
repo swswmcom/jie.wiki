@@ -12,6 +12,8 @@ ssr软件：[ssr软件](https://github.com/swswmcom/swingshequ/releases/download
 
 苹果手机ios：因为是封闭式系统，需要有应用商城 港区账号 付费购买软件才可以使用  
 
+## 节点地址：[节点](https://github.com/swswmcom/jie/blob/master/swswm.txt)
+
 凡是社区季会员都可以 联系我邮箱（**我提供港区账号给你下载软件 <font color=red>已经付费购买</font>**）
 
 <font color=red>年费用户 不会使用联系我  带上账号截图</font>
