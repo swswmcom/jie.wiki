@@ -4,6 +4,7 @@
 
 
 安卓需要把节点换成二维码 然后扫二维码添加节点 二维码生成地址[二维码](https://cli.im/) ssr:(这个开头的就是一条节点) （安装要安装两个软件 一个是翻墙软件  一个是扫码软件）
+
 ssr软件：[ssr软件](https://github.com/swswmcom/swingshequ/releases/download/ssr/shadowsocksr.apk)
 
 扫码软件：[扫码](https://github.com/swswmcom/swingshequ/releases/download/ssr/google.android.apk)
